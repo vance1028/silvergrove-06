@@ -65,7 +65,7 @@ func ComputeDeadlines(sailingAt, cutoffAt time.Time) WorkflowDeadlines {
 	return WorkflowDeadlines{
 		Booking: cutoffAt.Add(-36 * time.Hour),
 		Pickup:  sailingAt.Add(-24 * time.Hour),
-		Port:    cutoffAt.Add(-24 * time.Hour),
+		Port:    sailingAt.Add(-24 * time.Hour),
 		Customs: cutoffAt.Add(-6 * time.Hour),
 		Loading: cutoffAt,
 	}
